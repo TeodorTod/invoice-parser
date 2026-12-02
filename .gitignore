@@ -1,0 +1,35 @@
+# Dependencies
+/node_modules/
+
+# Build and test output
+/.next/
+/out/
+/build/
+/dist/
+/coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local environment and credentials
+.env*
+!/.env.example
+*.pem
+
+# Local invoices and confidential assignment materials
+/invoices/
+/samples/
+/sample-invoices/
+/assignment/
+/confidential/
+*.pdf
+
+# Archives and local logs
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+npm-debug.log*
+.DS_Store
